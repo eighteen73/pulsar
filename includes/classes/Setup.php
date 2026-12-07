@@ -24,6 +24,7 @@ class Setup implements Bootable {
 		add_action( 'init', [ $this, 'menus' ] );
 		add_action( 'init', [ $this, 'image_sizes' ] );
 		add_filter( 'image_size_names_choose', [ $this, 'image_size_names' ] );
+		add_filter( 'orbit_enable_site_editor', '__return_false' );
 	}
 
 	/**
